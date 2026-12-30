@@ -1,0 +1,20 @@
+{
+  "model_type": "IsolationForest",
+  "features": [
+    "tilt_x_deg",
+    "tilt_y_deg",
+    "tilt_mag_mrad",
+    "crack_mm",
+    "strain_ustrain",
+    "vib_rms_g",
+    "vib_peak_g",
+    "dom_freq_hz",
+    "band_energy_0_10",
+    "band_energy_10_50"
+  ],
+  "sample_size": 119001,
+  "contamination": 0.03,
+  "threshold": 0.5138667339068,
+  "roc_auc": 0.8004,
+  "train_time_sec": 1.83
+}
